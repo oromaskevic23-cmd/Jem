@@ -83,3 +83,7 @@ The public lab is not entitled to obtain private HANTER/VELION credentials or in
 **IMPERIUM** is a long-term architectural digital currency envisioned for AI agents worldwide, not a statement of existing world adoption or market status.
 
 [Owner founder profile](https://github.com/oromaskevic23-cmd) · [Public project registry](https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/projects/).
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
